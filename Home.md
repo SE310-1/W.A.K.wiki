@@ -1,0 +1,1 @@
+Welcome to the Wiki for of W.A.K! To get started on this project check out the [README.md](https://github.com/SE310-1/Assignment-1/blob/main/README.md) and the [Contributing Guidelines](https://github.com/SE310-1/Assignment-1/blob/main/Contributor_Guidelines.md)! Thank you 😊.
