@@ -9,8 +9,6 @@ This decision was made because we were getting increasingly confused and frustra
 Since TypeScript enforces type checking during compilation, it can catch type-related errors earlier, which reduces the amount of runtime errors, meaning bugs can be identified and addressed quicker and easier. Additionally, TypeScript encourages self-documenting code through it's explicit type definition. This makes code easier to understand both for the original developer, as well as any future developers that may encounter the code, which makes the codebase easier to maintain.
 
 # Additional Refactors
-In addition to this primary refactor, we also performed several minor refactors on some of the existing legacy functionality, which are detailed below.
-
 In the process of reviewing the legacy functionality, we also refactored the structure of several files. The main objective was to address inconsistencies and discrepancies in variable naming and structure, streamline the code for enhanced readability, and ensure a more maintainable and consistent codebase. To achieve this, we focused on implementing the DRY principle - Don't Repeat Yourself. This was done through methods such as extracting repeated patterns and logic into helper functions or utilities, and ensuring code was reused to avoid redundancy and improve maintainability. Provided below is a detailed explanation of how some of the key files were refactored in the code...
 
 ## Details
