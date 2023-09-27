@@ -13,6 +13,7 @@ In addition to this primary refactor, we also performed several minor refactors 
 
 In the process of reviewing the legacy functionality, we also refactored the structure of several files. The main objective was to address inconsistencies and discrepancies in variable naming and structure, streamline the code for enhanced readability, and ensure a more maintainable and consistent codebase. To achieve this, we focused on implementing the DRY principle - Don't Repeat Yourself. This was done through methods such as extracting repeated patterns and logic into helper functions or utilities, and ensuring code was reused to avoid redundancy and improve maintainability. Provided below is a detailed explanation of how some of the key files were refactored in the code...
 
+## Details
 ### useLogin
 The useLogin hook was refactored to enhance the login process. The async login function was streamlined, and the state management for isLoading and error was improved. The refactor also included better handling of server responses and JSON parsing. It now includes try-catch blocks to catch and handle errors that may occur during the login process. This ensures that errors, whether related to network requests or other unexpected issues, are properly handled and the error state is set accordingly. Destructuring was also done so that the user object is destructured directly from the context in the refactored code, making it easier to access user-related actions.
 
@@ -30,7 +31,7 @@ In this hook, a try-catch block was introduced to allow for better handling of e
 ### User Ratings Fetch
 In order to fix an issue with the persistence of the users ratings, some changes were made to the ratings fetch request. Instead of fetching the user's rating (or lack of rating) for a specific movie, the GET request was modified in order to fetch all of the users ratings, with the specific movie rating being searched for on the front-end instead. This 
 
-### Maintainability
+## Maintainability
 The refactoring efforts mentioned above play a pivotal role in mitigating technical debt while significantly enhancing code maintainability. Centralising our error handling within uniform try-catch blocks minimizes the accumulation of error-related technical debt, as it ensures consistent error reporting and reduces the likelihood of introducing new issues during maintenance. Improved variable naming, along with the integration of comments and documentation, assists not only in code readability but also in addressing the documentation-related aspect of technical debt. The modularisation of code and its consistent formatting further contribute to reducing the overall technical debt by making future enhancements and modifications more efficient and less error-prone.
 
 
