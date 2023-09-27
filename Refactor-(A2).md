@@ -1,4 +1,3 @@
-# Refactor
 # Frontend Language Migration
 ## Details
 We made a decision to migrate the front-end REACT components from Typescript to Javascript. This refactor involved adding new type declarations for function inputs and outputs, as well as changing the import Structure throughout all of the .jsx component files. In the future, we would like to also migrate the Hooks to typescript however resolving this technical debt would have a significant cost, meaning we decided it was out of scope for the current release (2.0.0).
@@ -10,7 +9,7 @@ This decision was made because we were getting increasingly confused and frustra
 Since TypeScript enforces type checking during compilation, it can catch type-related errors earlier, which reduces the amount of runtime errors, meaning bugs can be identified and addressed quicker and easier. Additionally, TypeScript encourages self-documenting code through it's explicit type definition. This makes code easier to understand both for the original developer, as well as any future developers that may encounter the code, which makes the codebase easier to maintain.
 
 # Additional Refactors
-In addition to this primary refactor, we also performed several minor refactors on some of the existing legacy funtionality, which are detailed below
+In addition to this primary refactor, we also performed several minor refactors on some of the existing legacy functionality, which are detailed below.
 
 The first aspect of the refactor we undertook was the addition of comments in the code. This was to improve code comprehensibility and streamline the development process, addressing a previously limited presence of explanatory comments within the codebase. This posed a substantial barrier to comprehending the code logic quickly. By adding short but clear comments throughout the code, we have tried to provide clarity and context, empowering developers to better understand and navigate the project. We believe this makes troubleshooting/debugging easier and ultimately elevates the overall code quality, ensuring a more accessible and efficient development experience for all contributors, present and future.
 
