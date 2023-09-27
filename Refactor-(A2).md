@@ -33,7 +33,8 @@ In the useRating hook, the rating function underwent significant refactoring. Th
 In this hook, a try-catch block was introduced to allow for better handling of errors that may occur during the signup process. If an error occurs, it sets the error state accordingly and sets isLoading to false. This provides a more robust and consistent error-handling mechanism.
 
 # Motive
-How this refactor has improved maintainability
+
+The comprehensive refactoring efforts applied to the files mentioned above play a pivotal role in mitigating technical debt while significantly enhancing code maintainability. Centralising our error handling within uniform try-catch blocks minimizes the accumulation of error-related technical debt, as it ensures consistent error reporting and reduces the likelihood of introducing new issues during maintenance. Improved variable naming, along with the integration of comments and documentation, assists not only in code readability but also in addressing the documentation-related aspect of technical debt. The modularisation of code and its consistent formatting further contribute to reducing the overall technical debt by making future enhancements and modifications more efficient and less error-prone. The introduction of Axios for HTTP requests, combined with consistent error-handling patterns, streamlines code and mitigates the technical debt associated with error management. Overall, these changes collectively serve to alleviate technical debt while improving the codebase's maintainability, making it well-prepared for future updates and development.
 
 
 
