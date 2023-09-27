@@ -30,7 +30,7 @@ In this hook, a try-catch block was introduced to allow for better handling of e
 ### User Ratings Fetch
 In order to fix an issue with the persistence of the users ratings, some changes were made to the ratings fetch request. Instead of fetching the user's rating (or lack of rating) for a specific movie, the GET request was modified in order to fetch all of the users ratings, with the specific movie rating being searched for on the front-end instead. This 
 
-## Motive
+### Maintainability
 The refactoring efforts mentioned above play a pivotal role in mitigating technical debt while significantly enhancing code maintainability. Centralising our error handling within uniform try-catch blocks minimizes the accumulation of error-related technical debt, as it ensures consistent error reporting and reduces the likelihood of introducing new issues during maintenance. Improved variable naming, along with the integration of comments and documentation, assists not only in code readability but also in addressing the documentation-related aspect of technical debt. The modularisation of code and its consistent formatting further contribute to reducing the overall technical debt by making future enhancements and modifications more efficient and less error-prone.
 
 
