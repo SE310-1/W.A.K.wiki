@@ -26,5 +26,9 @@ In the useRating hook, the rating function underwent significant refactoring. Th
 ### useSignup
 In this hook, a try-catch block was introduced to allow for better handling of errors that may occur during the signup process. If an error occurs, it sets the error state accordingly and sets isLoading to false. This provides a more robust and consistent error-handling mechanism.
 
+### Non code related refactor
+We decided to change the issue template for assignment 2 as the previous one lacked clarity by splitting up a user story into it's 3 components but most importantly it lacked any acceptance criteria.
+We believed these to be crucial issues in the template and so we decided to merge the three sections into one user story and added an acceptance criteria section.
+
 ## Maintainability
 The refactoring efforts mentioned above play a pivotal role in mitigating technical debt while significantly enhancing code maintainability. Centralising our error handling within uniform try-catch blocks minimizes the accumulation of error-related technical debt, as it ensures consistent error reporting and reduces the likelihood of introducing new issues during maintenance. Improved variable naming, along with the integration of comments and documentation, assists not only in code readability but also in addressing the documentation-related aspect of technical debt. The modularisation of code and its consistent formatting further contribute to reducing the overall technical debt by making future enhancements and modifications more efficient and less error-prone.
