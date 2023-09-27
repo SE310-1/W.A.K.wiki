@@ -1,11 +1,3 @@
-# Details
-*Refactor Details*
-
-
-# Motive
-
-The comprehensive refactoring efforts applied to the files mentioned above play a pivotal role in mitigating technical debt while significantly enhancing code maintainability. Centralising our error handling within uniform try-catch blocks minimizes the accumulation of error-related technical debt, as it ensures consistent error reporting and reduces the likelihood of introducing new issues during maintenance. Improved variable naming, along with the integration of comments and documentation, assists not only in code readability but also in addressing the documentation-related aspect of technical debt. The modularisation of code and its consistent formatting further contribute to reducing the overall technical debt by making future enhancements and modifications more efficient and less error-prone. The introduction of Axios for HTTP requests, combined with consistent error-handling patterns, streamlines code and mitigates the technical debt associated with error management. Overall, these changes collectively serve to alleviate technical debt while improving the codebase's maintainability, making it well-prepared for future updates and development.
-
 # Refactor
 # Frontend Language Migration
 ## Details
@@ -17,9 +9,8 @@ This decision was made because we were getting increasingly confused and frustra
 ## Maintainability
 Since TypeScript enforces type checking during compilation, it can catch type-related errors earlier, which reduces the amount of runtime errors, meaning bugs can be identified and addressed quicker and easier. Additionally, TypeScript encourages self-documenting code through it's explicit type definition. This makes code easier to understand both for the original developer, as well as any future developers that may encounter the code, which makes the codebase easier to maintain.
 
-In addition to this primary refactor, we also performed several minor refactors on some of the existing legacy funtionality, which are detailed below
-
 # Additional Refactors
+In addition to this primary refactor, we also performed several minor refactors on some of the existing legacy funtionality, which are detailed below
 
 The first aspect of the refactor we undertook was the addition of comments in the code. This was to improve code comprehensibility and streamline the development process, addressing a previously limited presence of explanatory comments within the codebase. This posed a substantial barrier to comprehending the code logic quickly. By adding short but clear comments throughout the code, we have tried to provide clarity and context, empowering developers to better understand and navigate the project. We believe this makes troubleshooting/debugging easier and ultimately elevates the overall code quality, ensuring a more accessible and efficient development experience for all contributors, present and future.
 
@@ -38,3 +29,6 @@ In the useRating hook, the rating function underwent significant refactoring. Th
 
 ### useSignup
 In this hook, a try-catch block was introduced to allow for better handling of errors that may occur during the signup process. If an error occurs, it sets the error state accordingly and sets isLoading to false. This provides a more robust and consistent error-handling mechanism.
+
+# Motive
+The comprehensive refactoring efforts applied to the files mentioned above play a pivotal role in mitigating technical debt while significantly enhancing code maintainability. Centralising our error handling within uniform try-catch blocks minimizes the accumulation of error-related technical debt, as it ensures consistent error reporting and reduces the likelihood of introducing new issues during maintenance. Improved variable naming, along with the integration of comments and documentation, assists not only in code readability but also in addressing the documentation-related aspect of technical debt. The modularisation of code and its consistent formatting further contribute to reducing the overall technical debt by making future enhancements and modifications more efficient and less error-prone. The introduction of Axios for HTTP requests, combined with consistent error-handling patterns, streamlines code and mitigates the technical debt associated with error management. Overall, these changes collectively serve to alleviate technical debt while improving the codebase's maintainability, making it well-prepared for future updates and development.
