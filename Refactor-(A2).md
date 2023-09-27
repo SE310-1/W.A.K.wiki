@@ -2,6 +2,8 @@
 ## Details
 We made a decision to migrate the front-end REACT components from Typescript to Javascript. This refactor involved adding new type declarations for function inputs and outputs, as well as changing the import Structure throughout all of the .jsx component files. In the future, we would like to also migrate the Hooks to typescript however resolving this technical debt would have a significant cost, meaning we decided it was out of scope for the current release (2.0.0).
 
+
+
 ## Motive 
 This decision was made because we were getting increasingly confused and frustrated with the lack of type declaration in the code, as it made it much harder to understand what the code was doing, because of this we decided to refactor the code and switch to TypeScript to increase the maintainability of the code by making it more readable.
 
