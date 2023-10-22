@@ -17,3 +17,14 @@ For this assignment, the next release of W.A.K was broken down into a series of 
 | Sam Cordner     | scor728@aucklanduni.ac.nz | Friends               |
 | Sukhleen Kaur   | skau811@aucklanduni.ac.nz | Favorites List        |
 | Vishva Dave     | vdav604@aucklanduni.ac.nz | Favorites List        |
+
+## Assignment 3
+For this assignment, the next release of W.A.K was broken down into a series of well-defined tasks which were documented as [issues](https://github.com/SE310-1/W.A.K/issues), and each team member was assigned a specific task, which would be later be integrated to achieve the intended functionality of the web service.
+| Name            | Email                     | Feature               |
+|-----------------|---------------------------|-----------------------|
+| Alex Hope       | ahop089@aucklanduni.ac.nz | Friends UI            |
+| Luca Eastwood   | leas002@aucklanduni.ac.nz | Social Authentication |
+| Kenny Lam       | klam656@aucklanduni.ac.nz | Friends UI            |
+| Sam Cordner     | scor728@aucklanduni.ac.nz | Recommendations       |
+| Sukhleen Kaur   | skau811@aucklanduni.ac.nz | Favourites Ordering   |
+| Vishva Dave     | vdav604@aucklanduni.ac.nz | Social Authentication |  
